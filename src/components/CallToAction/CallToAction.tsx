@@ -1,54 +1,56 @@
 import { aboutMe } from "./about.data";
+import {
+  Linkedin
+} from "lucide-react";
 
 export default function AboutCTA() {
   return (
-    <section id="about" className="py-24">
-      <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
-        {/* About me */}
-        <div>
-          <h2 className="text-3xl font-bold mb-4">
-            How I create value
-          </h2>
-
-          <p className="text-gray-600 leading-relaxed mb-6 whitespace-pre-line">
-            {aboutMe.description}
-          </p>
-
-          <ul className="space-y-2">
-            {aboutMe.highlights.map((item) => (
-              <li key={item} className="flex items-center gap-2">
-                <span className="w-2 h-2 bg-blue-600 rounded-full" />
-                {item}
-              </li>
-            ))}
-          </ul>
-        </div>
-
+    <section id="about" className="pt-12">
+      <div className="max-w-6xl mx-auto gap-12 items-center border-t border-b border-gray-500 py-8">
         {/* CTA */}
-        <div className="bg-blue-600 text-white rounded-2xl p-8 shadow-xl">
-          <h3 className="text-2xl font-bold mb-4">
-            Let’s work together 🚀
-          </h3>
-
-          <p className="text-blue-100 mb-6">
-            Looking for a frontend developer to bring your ideas to life?
-            Let’s talk about your project.
-          </p>
-
-          <div className="flex gap-4">
-            <a
-              href="#contact"
-              className="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition"
-            >
-              Contact Me
-            </a>
+        <div className="text-gray-700 rounded-2xl">
+          <div className="flex justify-between">
+            <h3 className="text-3xl font-bold mb-4">
+              HOW I CREATE VALUE
+            </h3>
 
             <a
-              href="/TranThuongThuong-CV.pdf"
-              className="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-blue-600 transition"
+              target="_blank"
+              rel="noreferrer"
+              href="/CV.pdf"
+              className="border border-gray-500 px-4 py-3 rounded-lg hover:bg-gray-400 hover:text-white transition"
             >
               Download CV
             </a>
+          </div>
+
+          <p className="text-gray-600 my-6">
+            A market research professional with 4 years of experience across agency and client-side roles in MNC corporate environments, I bring a fresh international perspective into the Canadian market.Combines rigorous research thinking with text mining and AI-assisted analysis to uncover timely, insight-rich understanding beyond traditional metrics.
+            <br />
+            If you are looking for someone who can translate complex market signals into clear, actionable direction, I would be excited to contribute.
+          </p>
+
+          <div className="mt-6">
+            <div className="flex items-center justify-between gap-4">
+              <a className=" border border-gray-500 hover:bg-gray-400 hover:text-white p-4 rounded-xl" target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/thuongthuong/">
+                Let's connect!
+              </a>
+
+              <div>
+                <span className="font-semibold mr-1">Map-pin:</span>
+                 Ottawa, Canada
+              </div>
+
+              <div>
+                <span className="font-semibold mr-1">Phone:</span>
+                +1 613 698 0890
+              </div>
+
+              <div>
+                <span className="font-semibold mr-1">Email:</span>
+                ththuong1304@gmail.com
+              </div>
+            </div>           
           </div>
         </div>
       </div>

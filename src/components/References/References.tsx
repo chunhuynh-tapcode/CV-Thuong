@@ -3,10 +3,10 @@ import ReferencesCard from "./ReferencesCard";
 
 export default function References() {
   return (
-    <section id="references" className="py-24 bg-gray-50">
-      <div className="max-w-6xl mx-auto px-4">
-        <h2 className="text-3xl font-bold mb-12 text-left">
-          References
+    <section id="references" className="py-12 bg-gray-50">
+      <div className="max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold mb-12 text-left text-gray-700">
+          REFERENCES
         </h2>
 
         <div className="grid md:grid-cols-3 gap-6">

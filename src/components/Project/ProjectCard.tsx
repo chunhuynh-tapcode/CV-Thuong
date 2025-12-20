@@ -11,11 +11,29 @@ interface Props {
 }
 
 export default function ProjectCard({ project, onClick }: Props) {
-  const TAG_COLORS: Record<string, string> = {
-    "Next.js": "bg-purple-500 text-white",
-    "TailwindCSS": "bg-green-500 text-white",
-    "TypeScript": "bg-blue-500 text-white",
-    Healthcare: "bg-red-500 text-white"
+  const TAG_COLOR_MAP: Record<string, string> = {
+    // Research type
+    "research agency": "bg-blue-100 text-blue-700",
+    "research in-house": "bg-indigo-100 text-indigo-700",
+    "secondary research": "bg-sky-100 text-sky-700",
+
+    // Methodology
+    qualitative: "bg-emerald-100 text-emerald-700",
+    quantitative: "bg-green-100 text-green-700",
+    "text mining": "bg-purple-100 text-purple-700",
+    "topic modelling": "bg-fuchsia-100 text-fuchsia-700",
+    "sentiment analysis": "bg-pink-100 text-pink-700",
+
+    // Strategy / business
+    segmentation: "bg-orange-100 text-orange-700",
+    "brand health track": "bg-teal-100 text-teal-700",
+    "ad-hoc research": "bg-cyan-100 text-cyan-700",
+    "project management": "bg-yellow-100 text-yellow-700",
+
+    // Innovation
+    "early-stage venture development": "bg-rose-100 text-rose-700",
+    "AI–Human collaboration": "bg-violet-100 text-violet-700",
+    "client-facing": "bg-lime-100 text-lime-700",
   };
   
   return (
@@ -27,7 +45,7 @@ export default function ProjectCard({ project, onClick }: Props) {
       <img
         src={project.image}
         alt={project.title}
-        className="w-full h-60 object-cover transition-transform duration-500 group-hover:scale-110"
+        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
       />
 
       {/* Overlay */}
@@ -51,7 +69,7 @@ export default function ProjectCard({ project, onClick }: Props) {
                   key={tag}
                   className={`
                     px-3 py-1 rounded-full text-xs font-medium backdrop-blur-sm
-                    ${TAG_COLORS[tag] || "bg-white/20 text-white"}
+                    ${TAG_COLOR_MAP[tag] || "bg-white/20 text-white"}
                   `}
                 >
                   {tag}
