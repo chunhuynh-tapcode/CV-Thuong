@@ -102,6 +102,8 @@ export default function ProjectModal({ project, onClose }: Props) {
                 ))}
               </div>
             )}
+
+            <div className="text-l italic text-red-500 mt-2 mb-2">All data shown are anonymized and for visualization purposes only.</div>
           </div>        
         </div>
       </div>

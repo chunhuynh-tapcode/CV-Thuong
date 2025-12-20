@@ -1,12 +1,12 @@
 import { aboutMe } from "./about.data";
 import {
-  Linkedin
+  MapPin
 } from "lucide-react";
 
 export default function AboutCTA() {
   return (
     <section id="about" className="pt-12">
-      <div className="max-w-6xl mx-auto gap-12 items-center border-t border-b border-gray-500 py-8">
+      <div className="max-w-4xl mx-auto gap-12 items-center border-t border-b border-gray-500 py-8">
         {/* CTA */}
         <div className="text-gray-700 rounded-2xl">
           <div className="flex justify-between">
@@ -25,7 +25,7 @@ export default function AboutCTA() {
           </div>
 
           <p className="text-gray-600 my-6">
-            A market research professional with 4 years of experience across agency and client-side roles in MNC corporate environments, I bring a fresh international perspective into the Canadian market.Combines rigorous research thinking with text mining and AI-assisted analysis to uncover timely, insight-rich understanding beyond traditional metrics.
+            A market research professional with 4 years of experience across agency and client-side roles in MNC corporate environments, I bring a fresh international perspective into the Canadian market. Combines rigorous research thinking with text mining and AI-assisted analysis to uncover timely, insight-rich understanding beyond traditional metrics.
             <br />
             If you are looking for someone who can translate complex market signals into clear, actionable direction, I would be excited to contribute.
           </p>
@@ -37,7 +37,7 @@ export default function AboutCTA() {
               </a>
 
               <div>
-                <span className="font-semibold mr-1">Map-pin:</span>
+                <MapPin className="inline-block mr-1 mb-1" size={16} />
                  Ottawa, Canada
               </div>
 

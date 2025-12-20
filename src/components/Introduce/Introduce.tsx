@@ -67,8 +67,8 @@ export default function Introduce() {
       </div>
 
       {/* EXPERIENCES – FLOATING */}
-      <div className="relative z-20 -mt-32">
-        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-6">
+      <div className="relative z-20 -mt-26">
+        <div className="max-w-5xl mx-auto px-4 grid md:grid-cols-3 gap-6">
           {experiences.map((experience, index) => (
             <div
               key={index}
